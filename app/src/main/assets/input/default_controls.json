@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "profile_name": "Default",
+  "tuning": {
+    "stick_mode": "floating",
+    "stick_deadzone": 0.12,
+    "sprint_lock_threshold": 1.25,
+    "look_sensitivity_x": 0.22,
+    "look_sensitivity_y": 0.18,
+    "look_acceleration": 1.15,
+    "auto_hide_touch_on_gamepad": true
+  },
+  "layers": {
+    "OnFoot": {
+      "widgets": [
+        { "id": "move_stick", "type": "thumbstick", "action": "Move", "x": 0.15, "y": 0.72, "size": 0.18, "opacity": 0.65, "customizable": true },
+        { "id": "look_surface", "type": "look_region", "action": "Look", "x": 0.45, "y": 0.00, "w": 0.55, "h": 1.00, "opacity": 0.00, "customizable": false },
+        { "id": "primary_action", "type": "circle_button", "action": "PrimaryAction", "label": "ACT", "x": 0.88, "y": 0.58, "size": 0.095, "opacity": 0.72, "customizable": true },
+        { "id": "aim_button", "type": "circle_button", "action": "Aim", "label": "AIM", "x": 0.76, "y": 0.63, "size": 0.08, "opacity": 0.68, "customizable": true },
+        { "id": "sprint_button", "type": "circle_button", "action": "Sprint", "label": "RUN", "x": 0.89, "y": 0.78, "size": 0.09, "opacity": 0.68, "customizable": true },
+        { "id": "jump_button", "type": "circle_button", "action": "Jump", "label": "JMP", "x": 0.79, "y": 0.83, "size": 0.08, "opacity": 0.68, "customizable": true },
+        { "id": "crouch_button", "type": "circle_button", "action": "Crouch", "label": "LOW", "x": 0.69, "y": 0.84, "size": 0.072, "opacity": 0.65, "customizable": true },
+        { "id": "holster_button", "type": "circle_button", "action": "HolsterToggle", "label": "GEAR", "x": 0.90, "y": 0.26, "size": 0.075, "opacity": 0.70, "customizable": true },
+        { "id": "context_interact", "type": "context_pill", "action": "Interact", "label": "INTERACT", "x": 0.72, "y": 0.42, "size": 0.085, "opacity": 0.85, "visible_only_near_target": true, "customizable": true }
+      ]
+    },
+    "InVehicle": {
+      "widgets": [
+        { "id": "steer_left", "type": "rect_button", "action": "SteerLeft", "label": "<", "x": 0.10, "y": 0.76, "size": 0.105, "opacity": 0.70, "customizable": true },
+        { "id": "steer_right", "type": "rect_button", "action": "SteerRight", "label": ">", "x": 0.23, "y": 0.76, "size": 0.105, "opacity": 0.70, "customizable": true },
+        { "id": "look_surface", "type": "look_region", "action": "Look", "x": 0.35, "y": 0.00, "w": 0.65, "h": 0.55, "opacity": 0.00, "customizable": false },
+        { "id": "throttle", "type": "rect_button", "action": "Throttle", "label": "GAS", "x": 0.90, "y": 0.74, "size": 0.115, "opacity": 0.75, "customizable": true },
+        { "id": "brake_reverse", "type": "rect_button", "action": "BrakeReverse", "label": "BRK", "x": 0.76, "y": 0.78, "size": 0.095, "opacity": 0.70, "customizable": true },
+        { "id": "handbrake", "type": "circle_button", "action": "Handbrake", "label": "DRF", "x": 0.89, "y": 0.53, "size": 0.08, "opacity": 0.68, "customizable": true },
+        { "id": "exit_vehicle", "type": "circle_button", "action": "ExitVehicle", "label": "EXIT", "x": 0.89, "y": 0.28, "size": 0.08, "opacity": 0.78, "customizable": true }
+      ]
+    }
+  }
+}
