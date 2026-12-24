@@ -16,11 +16,19 @@ jobs:
     timeout-minutes: 25
 
     steps:
-      - name: Checkout repository
-        uses: actions/checkout@v4
-        with:
-          ref: ${{ github.ref }}
-          fetch-depth: 0
+      - name: Checkout repository (SHA-256 safe)
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          if [ "${{ github.event_name }}" = "pull_request" ]; then
+            git init --object-format=sha256 .
+            git remote add origin "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+            git fetch --depth=1 origin "${{ github.ref }}"
+            git checkout --detach FETCH_HEAD
+          else
+            git clone --depth=1 --branch "${GITHUB_REF_NAME}" \
+              "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" .
+          fi
 
       - name: Set up Python 3
         uses: actions/setup-python@v5
