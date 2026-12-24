@@ -1,0 +1,33 @@
+# Gradle & Android Studio
+.gradle/
+build/
+app/build/
+local.properties
+*.iml
+.idea/
+captures/
+.cxx/
+.externalNativeBuild/
+
+# Generated SPIR-V binaries (compiled in CI via tools/build_shaders.py)
+app/src/main/assets/shaders/*.spv
+
+# Artifacts & logs
+*.apk
+*.aab
+*.log
+runtime.log
+
+# Large local media/models (keep out of Git)
+*.glb
+*.gltf
+*.hdr
+*.exr
+*.flac
+*.mp3
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
